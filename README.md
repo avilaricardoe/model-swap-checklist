@@ -4,7 +4,7 @@ A runbook for swapping or upgrading the model behind a production AI feature.
 
 Every team running on a hosted model does this at least once a year, usually because the vendor deprecated the model underneath them. Most teams treat it as a config change. It is a release. The prompt that behaves on one model misbehaves on the next: different formatting habits, different tool-call behavior, different refusal lines, different token economics. None of that shows up in a smoke test.
 
-This is the checklist I run. It assumes you already have some form of eval set; if you do not, that is step zero and the swap is your reason to build one.
+I run this checklist on every swap. It assumes you already have some form of eval set; if you do not, that is step zero and the swap is your reason to build one.
 
 ## The eight phases
 
@@ -24,4 +24,4 @@ The full checklist with per-phase items: [CHECKLIST.md](CHECKLIST.md). A fill-in
 - [ai-release-readiness-framework](https://github.com/avilaricardoe/ai-release-readiness-framework): the gate process this checklist plugs into.
 - [eval-gated-ci](https://github.com/avilaricardoe/eval-gated-ci): keep the regression from happening between swaps too.
 
-Maintained by Ricardo Avila, AI delivery lead and senior TPM in Austin, TX. More at [512ai.co](https://512ai.co).
+Maintained by Ricardo Avila. I work as an AI delivery lead and senior TPM in Austin, TX; more at [512ai.co](https://512ai.co).
